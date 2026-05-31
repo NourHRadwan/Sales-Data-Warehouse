@@ -1,0 +1,4 @@
+2026-05-31 16:46:55,694 - INFO - Sales Data Warehouse ETL Started
+2026-05-31 16:46:55,700 - INFO - Extracted 13 customers, 26 products, 10 sales records
+2026-05-31 16:46:55,702 - INFO - Revenue column created successfully
+2026-05-31 16:46:55,709 - INFO - Data loaded into SQLite database successfully
